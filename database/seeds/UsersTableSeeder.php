@@ -22,9 +22,9 @@ class UsersTableSeeder extends Seeder
     {
         DB::table('users')->insert([
             'name' => 'Admin',
-            'email' => 'admin@urlhum.com',
+            'email' => 'admin@adinusa.id',
             'email_verified_at' => now(),
-            'password' => Hash::make('urlhum'),
+            'password' => Hash::make('adinusa'),
             'role' => 'admin',
             'created_at' => now(),
             'updated_at' => now(),
